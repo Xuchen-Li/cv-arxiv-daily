@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.30
+## Updated on 2026.12.07
 ## Single Object & Visual Language Tracking
 
 | Publish Date | Title | Authors | PDF | Code |
